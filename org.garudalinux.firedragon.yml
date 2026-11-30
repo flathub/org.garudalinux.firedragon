@@ -38,8 +38,8 @@ modules:
       - tar -xf firedragon.linux-x64.tar.xz -C /app/lib
     sources:
       - type: file
-        url: https://gitlab.com/garuda-linux/firedragon/firedragon13/-/releases/v13.14.0/downloads/firedragon.linux-x64.tar.xz
-        sha256: 19c2c251fdb3a751bc5ff687ffa28ffe58022105ec472bf415bb7c2c5ed86506
+        url: https://gitlab.com/garuda-linux/firedragon/firedragon13/-/releases/v13.14.1/downloads/firedragon.linux-x64.tar.xz
+        sha256: 81c49d9d48e30d569adceb90a1af3b58d74df881bdcc1e4216829ba7a3165662
         x-checker-data:
           is-main-source: true
           type: json
@@ -55,8 +55,8 @@ modules:
       - tar -xf firedragon.linux-arm64.tar.xz -C /app/lib
     sources:
       - type: file
-        url: https://gitlab.com/garuda-linux/firedragon/firedragon13/-/releases/v13.14.0/downloads/firedragon.linux-arm64.tar.xz
-        sha256: fc0aa886cb77a9bdb8022b66a2fe308cfaa8d7c0fc02019319cfba013629fad1
+        url: https://gitlab.com/garuda-linux/firedragon/firedragon13/-/releases/v13.14.1/downloads/firedragon.linux-arm64.tar.xz
+        sha256: 8456edd7f27138820cbcaed6bd734616eed2c206da1bbc4046518a10692019b6
         x-checker-data:
           is-main-source: true
           type: json
@@ -79,8 +79,8 @@ modules:
     sources:
       - type: git
         url: https://gitlab.com/garuda-linux/firedragon/firedragon13.git
-        tag: v13.14.0
-        commit: 7dfd55a13d349d5063bbf4878980c62e7cc118c2
+        tag: v13.14.1
+        commit: 664d3133db7436b477b8d825d72770c54efedc09
         disable_submodules: true
         x-checker-data:
           is-main-source: true
